@@ -1,0 +1,72 @@
+
+.floating-decor {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.decor {
+  position: absolute;
+  color: #df79a7;
+  opacity: 0.7;
+  animation: floatDecor 6s ease-in-out infinite;
+}
+
+.decor-heart {
+  top: 25%;
+  left: 3%;
+  font-size: 32px;
+}
+
+.decor-star {
+  top: 35%;
+  right: 5%;
+  font-size: 35px;
+  animation-delay: 1s;
+}
+
+.decor-flower {
+  top: 65%;
+  left: 5%;
+  font-size: 30px;
+  animation-delay: 2s;
+}
+
+.decor-sparkle {
+  top: 78%;
+  right: 8%;
+  font-size: 28px;
+  animation-delay: 0.5s;
+}
+
+.decor-heart-two {
+  top: 88%;
+  left: 45%;
+  font-size: 24px;
+  animation-delay: 1.5s;
+}
+
+.decor-star-two {
+  top: 15%;
+  right: 25%;
+  font-size: 22px;
+  animation-delay: 2.5s;
+}
+
+@keyframes floatDecor {
+  0%, 100% {
+    transform: translateY(0) rotate(0deg);
+  }
+
+  50% {
+    transform: translateY(-18px) rotate(12deg);
+  }
+}
+
+@media (max-width: 768px) {
+  .decor {
+    opacity: 0.4;
+  }
+}

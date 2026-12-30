@@ -1,0 +1,390 @@
+
+/* ABOUT SCRAPBOOK SECTION */
+
+.about-section {
+  position: relative;
+  padding: 115px 6%;
+  overflow: hidden;
+  background: #fff9fb;
+}
+
+.about-scrapbook {
+  width: 100%;
+  max-width: 1160px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  align-items: center;
+  gap: 85px;
+}
+
+/* PHOTO COLLAGE */
+
+.about-photo-side {
+  min-height: 550px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.about-photo-side::before {
+  content: "";
+  position: absolute;
+  width: 370px;
+  height: 430px;
+  max-width: 95%;
+  background: #f8e0e9;
+  border-radius: 48% 52% 43% 57% / 47% 43% 57% 53%;
+  transform: rotate(-8deg);
+}
+
+.about-polaroid {
+  width: min(350px, 85%);
+  position: relative;
+  z-index: 2;
+  padding: 15px 15px 20px;
+  background: #fff;
+  box-shadow: 9px 16px 35px rgba(127, 78, 100, 0.14);
+  transform: rotate(-5deg);
+  transition: transform 0.45s ease, box-shadow 0.45s ease;
+}
+
+.about-polaroid:hover {
+  transform: rotate(0deg) translateY(-8px);
+  box-shadow: 12px 22px 40px rgba(127, 78, 100, 0.19);
+}
+
+.about-photo-wrap {
+  width: 100%;
+  height: 390px;
+  overflow: hidden;
+  background: #f8e9ef;
+}
+
+.about-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 25%;
+}
+
+.about-polaroid-caption {
+  min-height: 55px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  color: #c8799a;
+  font-family: var(--font-script);
+  font-size: 24px;
+}
+
+.about-washi-tape {
+  position: absolute;
+  top: 40px;
+  left: 50%;
+  transform: translateX(-50%) rotate(-7deg);
+  width: 115px;
+  height: 29px;
+  z-index: 4;
+  background: rgba(232, 169, 195, 0.72);
+  border: 1px dashed rgba(255, 255, 255, 0.8);
+}
+
+.about-sticker {
+  position: absolute;
+  z-index: 5;
+  color: #d879a2;
+  animation: about-float 4s ease-in-out infinite;
+  pointer-events: none;
+}
+
+.about-sticker-heart {
+  top: 65px;
+  right: 5%;
+  font-size: 54px;
+  transform: rotate(12deg);
+}
+
+.about-sticker-flower {
+  bottom: 100px;
+  left: 2%;
+  font-size: 43px;
+  animation-delay: 1s;
+}
+
+.about-side-note {
+  position: absolute;
+  z-index: 6;
+  bottom: 25px;
+  right: -5px;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 12px 17px;
+  background: #fff;
+  border: 1px solid #f2d8e4;
+  color: #bd7a96;
+  font-family: var(--font-script);
+  font-size: 18px;
+  transform: rotate(3deg);
+  box-shadow: 4px 5px 0 #f3dce6;
+}
+
+@keyframes about-float {
+  0%, 100% {
+    translate: 0 0;
+  }
+
+  50% {
+    translate: 0 -9px;
+  }
+}
+
+/* TEXT CONTENT */
+
+.about-content {
+  max-width: 620px;
+}
+
+.about-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #ca7899;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+.about-script-heading {
+  color: #d68baa;
+  font-family: var(--font-script);
+  font-size: 28px;
+  margin-bottom: 5px;
+}
+
+.about-title {
+  font-family: var(--font-heading);
+  font-size: clamp(37px, 4vw, 53px);
+  line-height: 1.2;
+  color: #392832;
+  margin-bottom: 22px;
+}
+
+.about-title span {
+  color: #dc82a7;
+  font-style: italic;
+}
+
+.about-lead {
+  font-size: 15px;
+  font-weight: 600;
+  color: #634b58;
+  line-height: 1.9;
+  margin-bottom: 16px;
+}
+
+.about-description {
+  font-size: 13px;
+  line-height: 2;
+  color: #887480;
+  margin-bottom: 14px;
+}
+
+/* DETAIL CARDS */
+
+.about-details-grid {
+  display: grid;
+  gap: 11px;
+  margin: 27px 0;
+}
+
+.about-detail-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 13px 16px;
+  background: #fff;
+  border: 1px solid #f1dce5;
+  border-radius: 5px 15px 15px 15px;
+  box-shadow: 3px 4px 0 #f8eaf0;
+  transition: 0.3s ease;
+}
+
+.about-detail-card:hover {
+  transform: translateX(6px);
+  border-color: #e3a8c1;
+}
+
+.about-detail-icon {
+  flex-shrink: 0;
+  width: 41px;
+  height: 41px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 13px;
+  color: #cf7a9e;
+  background: #fceaf1;
+}
+
+.about-detail-card h4 {
+  color: #59404d;
+  font-size: 12px;
+  margin-bottom: 4px;
+}
+
+.about-detail-card p {
+  color: #907987;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+/* BUTTONS */
+
+.about-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 13px;
+}
+
+.about-primary-button,
+.about-cv-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 13px 21px;
+  border-radius: 5px 23px 23px 23px;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.about-primary-button {
+  color: white;
+  background: #df83a9;
+  box-shadow: 4px 5px 0 #f3d5e1;
+}
+
+.about-primary-button:hover {
+  transform: translateY(-3px);
+}
+
+.about-cv-button {
+  color: #bd7092;
+  border: 1px solid #e9b8cb;
+  background: #fff;
+}
+
+.about-cv-button:hover {
+  background: #fce8f0;
+  transform: translateY(-3px);
+}
+
+.about-bottom-note {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 25px;
+  color: #bd8ba0;
+  font-family: var(--font-script);
+  font-size: 19px;
+}
+
+/* DARK MODE */
+
+.portfolio.dark-mode .about-section {
+  background: #271d2a;
+}
+
+.portfolio.dark-mode .about-photo-side::before {
+  background: #543347;
+}
+
+.portfolio.dark-mode .about-polaroid,
+.portfolio.dark-mode .about-side-note,
+.portfolio.dark-mode .about-detail-card,
+.portfolio.dark-mode .about-cv-button {
+  background: #302331;
+  border-color: #594052;
+}
+
+.portfolio.dark-mode .about-title,
+.portfolio.dark-mode .about-detail-card h4 {
+  color: #fff0f6;
+}
+
+.portfolio.dark-mode .about-lead,
+.portfolio.dark-mode .about-description,
+.portfolio.dark-mode .about-detail-card p {
+  color: #d0b7c4;
+}
+
+.portfolio.dark-mode .about-polaroid-caption,
+.portfolio.dark-mode .about-side-note {
+  color: #f0b1ca;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 850px) {
+  .about-section {
+    padding: 80px 6%;
+  }
+
+  .about-scrapbook {
+    grid-template-columns: 1fr;
+    gap: 50px;
+  }
+
+  .about-photo-side {
+    min-height: 520px;
+  }
+
+  .about-content {
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .about-section {
+    padding: 65px 6%;
+  }
+
+  .about-photo-side {
+    min-height: 420px;
+  }
+
+  .about-polaroid {
+    width: 82%;
+  }
+
+  .about-photo-wrap {
+    height: 310px;
+  }
+
+  .about-title {
+    font-size: 37px;
+  }
+
+  .about-description {
+    font-size: 12px;
+  }
+
+  .about-side-note {
+    right: 0;
+    font-size: 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .about-sticker {
+    animation: none;
+  }
+}

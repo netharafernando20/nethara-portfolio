@@ -1,0 +1,377 @@
+
+/* CONTACT SECTION */
+
+.contact-section {
+  padding: 100px 6% 25px;
+  background: #fffafd;
+  overflow: hidden;
+}
+
+.contact-container {
+  max-width: 1160px;
+  margin: 0 auto;
+}
+
+/* Main contact card */
+
+.contact-card {
+  position: relative;
+  min-height: 470px;
+  padding: 65px 7%;
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  align-items: center;
+  gap: 35px;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 85% 50%, #f9d8e6 0, transparent 32%),
+    linear-gradient(135deg, #fce8f0, #fff4f7);
+  border: 1px solid #f1d6e2;
+  border-radius: 10px 35px 35px 35px;
+  box-shadow: 7px 9px 0 rgba(224, 185, 202, 0.3);
+}
+
+.contact-content {
+  position: relative;
+  z-index: 2;
+}
+
+.contact-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: #c9799b;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.7px;
+}
+
+.contact-script {
+  margin-top: 22px;
+  color: #ce83a2;
+  font-family: var(--font-script);
+  font-size: 21px;
+}
+
+.contact-content h2 {
+  margin-top: 12px;
+  color: #392832;
+  font-family: var(--font-heading);
+  font-size: clamp(37px, 5vw, 55px);
+  line-height: 1.2;
+}
+
+.contact-content h2 span {
+  color: #d77fa3;
+  font-style: italic;
+}
+
+.contact-description {
+  max-width: 430px;
+  margin-top: 20px;
+  color: #846f7b;
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+/* Email button */
+
+.contact-email-button {
+  width: fit-content;
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+  margin-top: 26px;
+  padding: 15px 21px;
+  border-radius: 30px;
+  background: #d77fa3;
+  color: white;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 700;
+  box-shadow: 0 7px 17px rgba(191, 112, 150, 0.2);
+  transition: 0.3s ease;
+}
+
+.contact-email-button:hover {
+  background: #bf668e;
+  transform: translateY(-4px);
+  box-shadow: 0 10px 22px rgba(191, 112, 150, 0.3);
+}
+
+/* Social links */
+
+.contact-socials {
+  margin-top: 35px;
+}
+
+.contact-socials > span {
+  color: #a77d91;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.contact-social-links {
+  display: flex;
+  gap: 11px;
+  margin-top: 13px;
+}
+
+.contact-social-links a {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid #eac6d7;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.75);
+  color: #c47799;
+  transition: 0.3s ease;
+}
+
+.contact-social-links a:hover {
+  background: #d77fa3;
+  color: white;
+  transform: translateY(-4px);
+}
+
+/* Decorative envelope illustration */
+
+.contact-art {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 310px;
+}
+
+.contact-art-circle {
+  width: min(270px, 100%);
+  aspect-ratio: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.48);
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  border-radius: 50%;
+  box-shadow: 0 15px 40px rgba(185, 126, 154, 0.1);
+}
+
+.contact-envelope {
+  width: 155px;
+  height: 108px;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #e69aba;
+  border: 5px solid #fffafd;
+  border-radius: 8px;
+  box-shadow: 0 10px 20px rgba(171, 103, 137, 0.2);
+  transform: rotate(-7deg);
+}
+
+.contact-envelope::before,
+.contact-envelope::after {
+  content: "";
+  position: absolute;
+  bottom: -1px;
+  width: 0;
+  height: 0;
+  border-style: solid;
+}
+
+.contact-envelope::before {
+  left: 0;
+  border-width: 0 72px 55px 0;
+  border-color: transparent transparent #f4b7d0 transparent;
+}
+
+.contact-envelope::after {
+  right: 0;
+  border-width: 55px 72px 0 0;
+  border-color: #f8c9dc transparent transparent transparent;
+}
+
+.envelope-flap {
+  position: absolute;
+  top: -2px;
+  left: 0;
+  width: 0;
+  height: 0;
+  border-left: 72px solid transparent;
+  border-right: 72px solid transparent;
+  border-top: 58px solid #f9d4e2;
+  z-index: 2;
+}
+
+.envelope-heart {
+  position: relative;
+  z-index: 3;
+  color: white;
+  font-size: 35px;
+}
+
+.contact-sticker {
+  position: absolute;
+  bottom: 23px;
+  left: 50%;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: max-content;
+  padding: 13px 17px;
+  border: 1px solid #f0d8e3;
+  border-radius: 5px 16px 16px 16px;
+  background: white;
+  color: #c47799;
+  font-family: var(--font-script);
+  font-size: 15px;
+  box-shadow: 4px 5px 0 rgba(224, 185, 202, 0.3);
+  transform: translateX(-50%) rotate(-3deg);
+}
+
+.contact-decoration {
+  position: absolute;
+  color: #d77fa3;
+  font-size: 38px;
+}
+
+.contact-decoration-one {
+  top: 35px;
+  right: 35px;
+}
+
+.contact-decoration-two {
+  bottom: 28px;
+  left: 42%;
+  font-size: 45px;
+}
+
+.contact-sparkle {
+  position: absolute;
+  top: 34px;
+  left: 20%;
+  color: #d77fa3;
+  font-size: 40px;
+}
+
+/* Footer */
+
+.portfolio-footer {
+  padding: 35px 5px 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  color: #9a7b8c;
+  font-size: 10px;
+}
+
+.footer-brand {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #d77fa3;
+  font-family: var(--font-heading);
+  font-size: 19px;
+  font-weight: 700;
+}
+
+.footer-made {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.footer-made svg {
+  color: #d77fa3;
+}
+
+/* Dark theme */
+
+.portfolio.dark-mode .contact-section {
+  background: #271d2a;
+}
+
+.portfolio.dark-mode .contact-card {
+  background: #302331;
+  border-color: #594052;
+  box-shadow: 7px 9px 0 rgba(0, 0, 0, 0.12);
+}
+
+.portfolio.dark-mode .contact-content h2 {
+  color: #fff0f6;
+}
+
+.portfolio.dark-mode .contact-description {
+  color: #d0b7c4;
+}
+
+.portfolio.dark-mode .contact-art-circle,
+.portfolio.dark-mode .contact-social-links a,
+.portfolio.dark-mode .contact-sticker {
+  background: #493347;
+  border-color: #68485d;
+  color: #f0b1ca;
+}
+
+.portfolio.dark-mode .portfolio-footer {
+  color: #d0b7c4;
+}
+
+/* Responsive */
+
+@media (max-width: 760px) {
+  .contact-section {
+    padding: 75px 6% 20px;
+  }
+
+  .contact-card {
+    grid-template-columns: 1fr;
+    padding: 45px 8%;
+    gap: 20px;
+  }
+
+  .contact-art {
+    min-height: 280px;
+  }
+
+  .contact-decoration-two {
+    left: 15%;
+  }
+
+  .portfolio-footer {
+    justify-content: center;
+    text-align: center;
+  }
+}
+
+@media (max-width: 430px) {
+  .contact-content h2 {
+    font-size: 39px;
+  }
+
+  .contact-art-circle {
+    width: 230px;
+  }
+
+  .contact-sticker {
+    bottom: 12px;
+    font-size: 13px;
+  }
+}
+.linkedin-icon {
+  font-family: Arial, sans-serif;
+  font-size: 19px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.contact-social-links a.linkedin-icon:hover {
+  background: #d77fa3;
+  color: white;
+}

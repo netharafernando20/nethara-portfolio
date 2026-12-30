@@ -1,0 +1,142 @@
+
+.lamp-control {
+  position: fixed;
+  top: 0;
+  right: 55px;
+  width: 100px;
+  height: 190px;
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  pointer-events: none;
+}
+
+.lamp-glow {
+  position: absolute;
+  top: 48px;
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  filter: blur(35px);
+  pointer-events: none;
+  transition: opacity 0.6s ease;
+}
+
+.glow-on {
+  background: rgba(255, 215, 140, 0.48);
+  opacity: 1;
+}
+
+.glow-off {
+  background: rgba(255, 215, 140, 0.05);
+  opacity: 0;
+}
+
+.lamp-shade {
+  position: relative;
+  width: 74px;
+  height: 75px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  z-index: 2;
+}
+
+.lamp-shade-top {
+  width: 18px;
+  height: 12px;
+  background: #d58ba9;
+  border-radius: 6px 6px 0 0;
+}
+
+.lamp-shade-body {
+  width: 74px;
+  height: 49px;
+  background: linear-gradient(145deg, #f7d6e3, #e8a9c2);
+  border-radius: 38px 38px 9px 9px;
+  clip-path: polygon(20% 0, 80% 0, 100% 100%, 0 100%);
+  box-shadow: 0 8px 18px rgba(194, 117, 150, 0.2);
+}
+
+.lamp-bulb {
+  position: absolute;
+  bottom: -13px;
+  width: 35px;
+  height: 35px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #d89b51;
+  filter: drop-shadow(0 0 9px rgba(255, 221, 147, 0.9));
+}
+
+.lamp-cord {
+  position: relative;
+  height: 95px;
+  width: 30px;
+  display: flex;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.lamp-pull-line {
+  width: 2px;
+  height: 65px;
+  background: #c98ca5;
+  transform-origin: top;
+}
+
+.lamp-pull-handle {
+  position: absolute;
+  top: 58px;
+  width: 22px;
+  height: 29px;
+  border-radius: 12px 12px 15px 15px;
+  background: linear-gradient(135deg, #e9a9c3, #c96f98);
+  border: 2px solid #fff0f5;
+  box-shadow: 0 3px 8px rgba(190, 111, 145, 0.3);
+  cursor: grab;
+  touch-action: none;
+  pointer-events: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.lamp-pull-handle:active {
+  cursor: grabbing;
+}
+
+.lamp-pull-handle span {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: white;
+}
+
+.lamp-hint {
+  position: absolute;
+  top: 172px;
+  right: 0;
+  width: 130px;
+  text-align: center;
+  color: #bd819a;
+  font-size: 10px;
+  white-space: nowrap;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  pointer-events: none;
+}
+
+.lamp-control:hover .lamp-hint {
+  opacity: 1;
+}
+
+@media (max-width: 600px) {
+  .lamp-control {
+    right: 12px;
+    transform: scale(0.8);
+    transform-origin: top right;
+  }
+}
